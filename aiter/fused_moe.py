@@ -2868,7 +2868,7 @@ def get_2stage_cfgs(
         _s2_tk = pick_flydsl_stage2_tile_k(inter_dim)
         # Per token tier: (tile_m, stage1 suffix, stage2 suffix).
         if token < 2048:
-            _tile_m, _s1_sfx, _s2_sfx = 32, "_w2", "_bnt2"
+            _tile_m, _s1_sfx, _s2_sfx = 32, "_w3", "_bnt2"
         elif token < 4096:
             _tile_m, _s1_sfx, _s2_sfx = 64, "_w3_bnt0", ""
         elif token < 16384:
